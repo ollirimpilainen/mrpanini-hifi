@@ -1,0 +1,460 @@
+<!doctype html><html lang="fi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<style>html{width:1440px;overflow-x:hidden}body{overflow-x:hidden}</style><script>(function(){function s(){var z=document.documentElement.clientWidth/1440;var d=document.documentElement;d.style.zoom=z;d.style.setProperty("--fold",Math.round(innerHeight/z)+"px")}s();addEventListener("resize",s)})()</script><title>Mr. Panini: Tapahtumat ja areenat (hi-fi)</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&amp;display=swap"><style>
+@font-face{font-family:Monaz;src:url("https://mrpanini.fi/app/themes/mrpanini-fi/build/fonts/monaz/Monaz-Regular.ttf") format("truetype");font-display:swap}
+@font-face{font-family:Gelica;src:url("https://mrpanini.fi/app/themes/mrpanini-fi/build/fonts/gelica/gelica-regular.otf") format("opentype");font-display:swap}
+body{margin:0;background:#fff4d5}
+.k{--yellow:#ffc72c;--yellow-h:#f8b600;--cream:#fff4d5;--maroon:#3d0014;--espresso:#1c1111;--red:#cc1717;--white:#fff;
+--line:rgba(61,0,20,.16);--field:rgba(61,0,20,.55);
+font-family:Poppins,system-ui,sans-serif;font-weight:500;font-size:18px;line-height:1.65;color:var(--espresso);background:var(--cream);
+-webkit-font-smoothing:antialiased;font-synthesis:none;font-kerning:normal;overflow-x:clip}
+.k *,.k *::before,.k *::after{box-sizing:border-box}
+.k p{margin:0}
+.k h1,.k h2,.k h3{margin:0}
+.wrap{max-width:1152px;margin:0 auto}
+/* tyyppiroolit: teeman arvot */
+.t-h1{font-family:Monaz,system-ui;font-size:64px;line-height:1.15;text-transform:uppercase;color:var(--maroon);text-wrap:balance;font-weight:400}
+.t-h1s{font-family:Monaz,system-ui;font-size:47.25px;line-height:1.15;text-transform:uppercase;color:var(--maroon);text-wrap:balance;font-weight:400}
+.t-h2{font-family:Monaz,system-ui;font-size:36px;line-height:1.2;text-transform:uppercase;color:var(--maroon);text-wrap:balance;font-weight:400}
+.t-h3{font-family:Poppins,system-ui;font-weight:600;font-size:31.5px;line-height:1.2;text-transform:uppercase;color:var(--maroon)}
+.t-card{font-family:Poppins,system-ui;font-weight:600;font-size:20px;line-height:1.35;color:var(--maroon)}
+.t-lead{font-size:20px;line-height:1.6}
+.t-body{font-size:18px;line-height:1.65}
+.t-small{font-size:15px;line-height:1.55}
+.t-num{font-family:Monaz,system-ui;font-weight:400;font-size:36px;line-height:1;text-transform:uppercase;color:var(--maroon);font-variant-numeric:tabular-nums;white-space:nowrap}
+.t-num-p{font-family:Poppins,system-ui;font-weight:600;font-size:32px;line-height:1;color:var(--maroon);font-variant-numeric:tabular-nums;white-space:nowrap;letter-spacing:-.01em}
+.t-link{font-family:Gelica,Georgia,serif;font-weight:400;font-size:16px;letter-spacing:.04em;text-transform:uppercase;color:var(--red);text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:.22em;display:inline-flex;align-items:center;gap:8px}
+/* kollaasin omat merkinnät (vain tällä artboardilla) */
+.lbl{font-size:15px;line-height:1.4;color:var(--espresso);font-weight:600}
+.note{font-size:15px;line-height:1.5;color:var(--espresso);max-width:44ch}
+.sec{padding:88px 0;border-top:1px solid var(--line)}
+.sec-h{display:grid;grid-template-columns:280px 1fr;gap:48px;margin-bottom:56px;align-items:baseline}
+.sec-h .t-card{font-size:24px}
+.row{display:grid;grid-template-columns:280px 1fr;gap:48px;align-items:start;margin-top:56px}
+/* header (nykyinen) */
+.hd{background:var(--cream)}
+.hd .wrap{display:flex;align-items:center;justify-content:space-between;height:104px}
+.hd img{width:72px;height:72px;display:block}
+.nav{display:flex;gap:36px;align-items:center;font-family:Gelica,Georgia,serif;font-weight:400;font-size:15px;letter-spacing:.03em;text-transform:uppercase;color:#20201f}
+.nav .on{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:8px}
+.nav .lang{padding-left:24px;border-left:1.5px solid #20201f}
+/* painike */
+.btn{display:inline-flex;align-items:center;justify-content:center;height:52px;padding:0 32px;border-radius:50px;background:var(--yellow);color:var(--espresso);
+font-family:Gelica,Georgia,serif;font-weight:400;font-size:16px;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;border:0;white-space:nowrap}
+.btn.h{background:var(--yellow-h)}
+.btn.f{outline:3px solid var(--maroon);outline-offset:3px}
+.btn.p{transform:scale(.97);background:var(--yellow-h)}
+.btn.syn{font-weight:700}
+.states{display:flex;gap:40px;align-items:flex-end;flex-wrap:wrap}
+.state{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+/* värit */
+.sw{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.sw .c{height:132px;border-radius:20px;border:1px solid var(--line)}
+.sw .n{margin-top:14px;font-weight:600;font-size:15px;line-height:1.4;color:var(--maroon)}
+.sw .v{font-size:15px;line-height:1.5}
+.ratio{display:flex;height:56px;border-radius:28px;overflow:hidden;border:1px solid var(--line)}
+.ratio div{display:flex;align-items:center;padding:0 20px;font-size:15px;font-weight:600}
+/* kuvat ja kortit */
+.img44{border-radius:24px;overflow:hidden;background:var(--white)}
+.img44 img{width:100%;height:100%;object-fit:cover;display:block}
+.ph{border-radius:24px;background:var(--white);display:flex;align-items:center;justify-content:center;color:rgba(61,0,20,.35)}
+.segs{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.seg{position:relative;aspect-ratio:4/3;border-radius:24px;overflow:hidden;background:var(--white);display:flex;flex-direction:column;justify-content:flex-end;padding:0 32px 30px}
+.seg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.seg.kuva::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(61,0,20,.88) 0%,rgba(61,0,20,.62) 26%,rgba(61,0,20,0) 58%)}
+.seg>*:not(img){position:relative;z-index:1}
+.seg.kuva h3{color:var(--white)}
+.seg.kuva .t-link{color:var(--yellow)}
+.seg .t-link{margin-top:8px;align-self:flex-start}
+.seg .ikoni{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:rgba(61,0,20,.35);z-index:0}
+/* faktakortti */
+.fakta{background:var(--white);border-radius:20px;padding:8px 32px;max-width:560px}
+.fakta .r{display:grid;grid-template-columns:120px 1fr 1fr;gap:24px;align-items:center;padding:22px 0;border-bottom:1px solid var(--line)}
+.fakta .r:last-child{border-bottom:0}
+.fakta .pn{font-weight:600;font-size:20px;line-height:1.35;color:var(--maroon)}
+.fakta .u{font-size:15px;line-height:1.3;margin-top:8px}
+.fakta .zero{display:flex;align-items:baseline;gap:16px}
+/* maroon-kaista */
+.band{position:relative;background:var(--maroon);color:var(--cream);margin:0 -144px;padding:96px 144px 104px}
+.band .t-h2{color:var(--cream)}
+.band .wv-t,.band .wv-b{position:absolute;left:-4px;width:calc(100% + 8px);height:56px;color:var(--maroon);display:block}
+.band .wv-t{top:-55px}
+.band .wv-b{bottom:-55px;transform:rotate(180deg)}
+.band-g{display:grid;grid-template-columns:5fr 7fr;gap:80px;align-items:center}
+.tl{list-style:none;margin:40px 0 0;padding:0}
+.tl li{position:relative;padding:0 0 30px 52px}
+.tl li::before{content:"";position:absolute;left:0;top:4px;width:24px;height:24px;border-radius:50%;border:2.5px solid var(--yellow)}
+.tl li:last-child::before{background:var(--yellow)}
+.tl li::after{content:"";position:absolute;left:12px;top:32px;bottom:2px;width:1.5px;background:rgba(255,244,213,.35)}
+.tl li:last-child::after{display:none}
+.tl b{display:block;font-weight:600;font-size:20px;line-height:1.35;color:var(--white)}
+.tl span{font-size:15px;line-height:1.5}
+.band .t-link{color:var(--yellow)}
+/* lomake */
+.form{display:grid;grid-template-columns:repeat(4,1fr);gap:28px 24px}
+.fld{display:flex;flex-direction:column;gap:8px}
+.fld label{font-weight:600;font-size:15px;line-height:1.3;color:var(--maroon)}
+.inp{height:52px;border-radius:12px;background:var(--white);border:1.5px solid var(--field);padding:0 16px;display:flex;align-items:center;justify-content:space-between;font-size:18px;color:var(--espresso)}
+.inp.ph-t{color:rgba(28,17,17,.62)}
+.inp.fo{border:2px solid var(--maroon);box-shadow:0 0 0 3px rgba(255,199,44,.9)}
+.inp.er{border:2px solid var(--red)}
+.err{font-size:15px;line-height:1.4;color:var(--red);font-weight:500}
+/* taulukko */
+.tbl{width:100%;border-collapse:collapse;font-size:15px;line-height:1.5}
+.tbl thead th{font-weight:600;font-size:20px;line-height:1.35;color:var(--maroon)}
+.tbl th,.tbl td{text-align:left;vertical-align:top;padding:18px 20px;border-bottom:1px solid var(--line)}
+.tbl thead th{border-bottom:1.5px solid var(--maroon);padding-top:22px}
+.tbl th[scope=row]{font-weight:500;width:180px}
+.roles th[scope=row]{width:280px}
+.roles td,.roles tbody th{padding-top:14px;padding-bottom:14px;vertical-align:middle}
+.tbl .rec{background:var(--white)}
+.tbl thead .rec{border-radius:20px 20px 0 0}
+.tbl tbody tr:last-child .rec{border-radius:0 0 20px 20px}
+.tbl .dev{font-weight:600;font-size:20px;color:var(--maroon);display:block}
+.tbl .tag{display:block;margin-top:4px;font-size:15px;line-height:1.3;font-weight:600;color:var(--red)}
+.tbl .v{font-weight:600;color:var(--maroon);white-space:nowrap}
+.tbl .ei{color:var(--espresso)}
+/* haitari */
+.acc{border-top:1px solid var(--line)}
+.acc .it{border-bottom:1px solid var(--line);padding:24px 0}
+.acc .q{display:flex;justify-content:space-between;align-items:center;gap:24px;font-weight:600;font-size:20px;line-height:1.35;color:var(--maroon)}
+.acc .a{margin-top:12px;max-width:62ch}
+/* kombo */
+.kombo{display:grid;grid-template-columns:200px 1fr auto;gap:28px;align-items:center;background:var(--white);border-radius:20px;padding:16px 32px 16px 16px;max-width:760px}
+.kombo .img44{border-radius:12px;height:150px}
+.kombo .s{font-size:15px;line-height:1.5}
+.kombo .s b{display:block;font-weight:600;color:var(--maroon)}
+/* usp */
+.usp{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 40px;list-style:none;margin:0;padding:0}
+.usp li{display:flex;gap:14px;align-items:flex-start;font-weight:600;font-size:20px;line-height:1.35;color:var(--maroon)}
+.usp svg{flex:none;margin-top:2px;color:var(--maroon)}
+/* footer (nykyinen) */
+.ft{position:relative;background:var(--red);color:var(--white);margin-top:140px;padding:64px 0 72px}
+.ft .wv-t{position:absolute;left:-4px;top:-55px;width:calc(100% + 8px);height:56px;color:var(--red)}
+.ft .wrap{display:grid;grid-template-columns:88px 1fr 1fr auto;gap:32px;align-items:start;font-size:14px;line-height:1.6}
+.ft img{width:72px;height:72px;display:block}
+.ft b{font-weight:600;font-size:15px}
+
+.hd{position:relative;z-index:2}
+.nw{white-space:nowrap}
+.lbl-bar{background:var(--cream);padding:56px 0 24px;border-top:1px solid var(--line)}
+.hq{display:flex;gap:40px;flex-wrap:wrap;margin-top:40px;padding-top:28px;border-top:1px solid var(--line)}
+.hq-l{display:inline-flex;align-items:center;gap:10px;font-family:Poppins,system-ui,sans-serif;font-weight:600;font-size:20px;line-height:1.3;color:var(--maroon);text-decoration:none}
+.hq-l:hover .mat-nuoli{transform:translateX(4px)}
+.hq-l .mat-nuoli svg{width:20px;height:20px}
+.ing{position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:32px;min-height:760px;padding:56px 48px 136px;box-sizing:border-box;background:var(--cream)}
+.ing-bg{position:absolute;inset:0;background-position:center;background-size:cover;animation:ingDrift 24s cubic-bezier(.45,0,.55,1) infinite alternate}
+.ing-mr{position:absolute;right:6%;bottom:56px;width:200px;transform:rotate(-10deg);z-index:1}
+@keyframes ingDrift{from{transform:scale(1.04)}to{transform:scale(1.12) translateX(-1.5%)}}
+@media (prefers-reduced-motion:reduce){.ing-bg{animation:none}}
+.ing-txt{position:relative;z-index:2;margin:0;max-width:50rem;font-size:36px;line-height:1.62;font-weight:700;color:var(--maroon);text-align:center;text-wrap:balance}
+.ing-txt span{background:var(--yellow);padding:4px 14px;border-radius:6px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.ing .btn{position:relative;z-index:2;background:var(--maroon);color:var(--cream)}
+/* USP: maroon-kaista aaltoreunalla, kolme USP:tä riveinä, isot keltaiset rastit (Olli valitsi A:n 16.12.2026) */
+.usp3{position:relative;background:var(--maroon);padding:72px 0 168px}
+.usp3 .wv{position:absolute;left:-4px;top:-55px;width:calc(100% + 8px);height:56px;color:var(--maroon);display:block}
+.usp3 .t-h2{color:var(--yellow);margin:0 0 48px}
+.usp3 ul{display:grid;gap:28px;list-style:none;margin:0;padding:0}
+.usp3 li{display:grid;grid-template-columns:44px 1fr;gap:24px;align-items:center}
+.usp3 svg{display:block;color:var(--yellow)}
+.usp3 .t-card{margin:0;color:var(--cream);font-size:26px;line-height:1.3}
+/* Myyntipaikat: hyväksytty segmenttikortti (teksti kuvan päällä, maroon-liukuväri alareunassa) */
+.usp3 .wv-ala{position:absolute;left:-4px;bottom:-1px;width:calc(100% + 8px);height:56px;color:var(--cream);display:block}
+.segsec{background:var(--yellow);padding:96px 0 128px}
+.seg-top{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:80px;align-items:end;margin-bottom:48px}
+.segsec .seg-top .t-h2,.segsec .seg-top .t-lead{margin:0}
+.segsec .seg{color:var(--cream);box-shadow:0 30px 60px -36px rgba(61,0,20,.6);transition:transform .8s cubic-bezier(.32,.72,0,1)}
+.segsec .seg:hover{transform:translateY(-14px)}
+.segsec .seg img{transition:transform 1.2s cubic-bezier(.32,.72,0,1)}
+.segsec .seg:hover img{transform:scale(1.06)}
+.segsec .seg .t-card{color:var(--cream)}
+.segsec .t-h2{margin:0 0 16px}
+.segsec .t-lead{max-width:62ch;margin:0 0 48px}
+.segsec .seg{padding:0 20px 24px}
+.segsec .seg h3{margin:0;white-space:nowrap}
+.matsec{background:var(--cream);padding:120px 0}
+.mat{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:80px;align-items:center}
+.mat .t-h2{margin:0 0 32px}
+.mat-lista{list-style:none;margin:0 0 40px;padding:0;display:grid;gap:4px}
+.mat-lista a{display:inline-flex;align-items:center;gap:12px;padding:8px 0;font-family:Poppins,system-ui,sans-serif;font-weight:600;font-size:26px;line-height:1.3;color:var(--maroon);text-decoration:none}
+.mat-nuoli{display:inline-flex;color:var(--maroon);transition:transform .2s cubic-bezier(.32,.72,0,1)}
+.mat-nuoli svg{width:22px;height:22px}
+.mat-lista a:hover .mat-nuoli{transform:translateX(4px)}
+.mat-kuva{border-radius:24px;background:#e8e6e1;aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;color:rgba(28,17,17,.32)}
+.ukk{background:var(--maroon);padding:120px 0 128px}
+.ukk .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:80px;align-items:start}
+.ukk .t-h2{margin:0}
+.ukk .t-h2{color:var(--yellow)}
+.ukk .acc{--line:rgba(255,244,213,.22)}
+.ukk .acc .q,.ukk .acc .a{color:var(--cream)}
+.tuo{background:var(--cream);padding:120px 0 128px;overflow:hidden}
+.tuo .tk-kuva{background:transparent;padding:0 0 0}
+.tuo-nav button{background:transparent}
+.tuo-rail .tk-kuva{height:180px}
+.tuo .tk-kuva img{object-position:center bottom}
+.tuo .t-h2{margin:0}
+.tuo-ing{margin:20px 0 0;max-width:62ch}
+.tuo .seg-top{margin-bottom:0;align-items:start}
+.tuo .seg-top .t-h2,.tuo .seg-top .tuo-ing{margin:0}
+.tg{margin-top:64px}
+.tilaus{background:var(--yellow);padding:120px 0 128px}
+.tilaus .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:80px;align-items:start}
+.tilaus .t-h2{margin:0}
+.ord{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.opt{background:var(--cream);border-radius:24px;padding:40px;display:flex;flex-direction:column;gap:14px;min-height:240px;box-sizing:border-box;border:2px solid transparent}
+.opt.rec{border-color:var(--maroon)}
+.opt .tg-h,.opt .t-body{margin:0}
+.askel{background:var(--maroon);padding:120px 0 128px}
+.askel .t-h2{margin:0 0 56px;color:var(--yellow)}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px}
+.steps li{display:flex;flex-direction:column;gap:12px;padding-top:28px;border-top:1px solid rgba(255,244,213,.22)}
+.as-no{font-family:Monaz,system-ui;font-size:64px;line-height:1;color:var(--yellow);margin-bottom:12px}
+.steps .tg-h{margin:0;color:var(--cream)}
+.steps .t-body{margin:0;color:var(--cream)}
+.cta{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:80px;align-items:start;margin-top:144px}
+.cta .t-h2{margin:0;color:var(--yellow)}
+.cta .t-lead{margin:20px 0 0;color:var(--cream)}
+.rep{display:flex;gap:20px;align-items:center;margin-top:40px}
+.rep-kuva{width:88px;height:88px;border-radius:50%;background:#e8e6e1;color:rgba(28,17,17,.32);display:flex;align-items:center;justify-content:center;flex:none}
+.rep-kuva svg{width:28px;height:28px}
+.rep p{margin:0}
+.rep-r{color:rgba(255,244,213,.72)}
+.rep .rep-n{color:var(--cream)}
+.rep-m{color:var(--yellow);text-decoration:underline;text-underline-offset:3px}
+.form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 16px;background:var(--cream);border-radius:24px;padding:40px}
+.form .full{grid-column:1/-1}
+.form label{display:block;font-weight:600;color:var(--maroon);margin-bottom:8px}
+.fld{height:52px;border-radius:12px;background:var(--white);border:1.5px solid rgba(61,0,20,.2);box-sizing:border-box}
+.fld.area{height:112px}
+.form .fld.sel{display:flex;flex-direction:row;text-align:left;align-items:center;justify-content:space-between;padding:0 16px;font-family:Poppins,system-ui,sans-serif;font-size:18px;color:rgba(28,17,17,.55)}
+.form .fld.sel::after{content:"";width:8px;height:8px;border-right:2px solid var(--maroon);border-bottom:2px solid var(--maroon);transform:rotate(45deg) translateY(-3px)}
+.form .btn{border:0;cursor:pointer;margin-top:8px}
+.ft{margin:0;position:relative;background:var(--red);padding:110px 0 80px;color:var(--white);font-family:Poppins,system-ui,sans-serif;font-size:14px;font-weight:500;line-height:1.65}
+.ft-wv{position:absolute;left:-4px;top:-55px;width:calc(100% + 8px);height:56px;color:var(--red);display:block}
+.ft .wrap{display:grid;grid-template-columns:5fr 3fr auto 2fr;gap:48px;align-items:start}
+.ft-logo{display:grid;grid-template-columns:100px 1fr;column-gap:34px;row-gap:32px}
+.ft-logo img{width:100px;height:100px;border-radius:50%;object-fit:cover;object-position:top;background:var(--yellow)}
+.ft-h{margin:0;font-size:18px;font-weight:700;line-height:1.25;color:var(--white)}
+.ft p{margin:0}
+.ft-some{grid-column:1/-1;display:flex;gap:10px}
+.ft-some a{width:32px;height:32px;border-radius:4px;background:#20201f;color:var(--white);display:inline-flex;align-items:center;justify-content:center}
+.ft-menu{list-style:none;margin:0;padding:0}
+.ft-menu a,.ft a{color:var(--white);text-decoration:none}
+.ft-menu a:hover{text-decoration:underline}
+.ft .btn{color:var(--espresso)}
+.nosto{margin-top:56px;background:var(--yellow);border-radius:24px;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:center;padding:56px 56px 56px 64px;overflow:hidden}
+.nosto-txt{display:flex;flex-direction:column;align-items:flex-start;gap:16px}
+.nosto .t-h2,.nosto .t-lead{margin:0}
+.nosto .tk-tag{margin-bottom:-8px}
+.nosto-m{margin:0;color:var(--maroon)}
+.nosto .t-link{margin-top:8px}
+.nosto-kuva{height:320px;display:flex;align-items:center;justify-content:center}
+.nosto-kuva img{width:112%;max-width:none;height:100%;object-fit:contain;transform:rotate(-6deg);transition:transform .4s cubic-bezier(.32,.72,0,1)}
+.nosto:hover .nosto-kuva img{transform:rotate(-4deg) scale(1.03)}
+.nk{flex:0 0 400px;background:var(--yellow);border-radius:24px;padding:28px 28px 24px;display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.nk .t-h2,.nk .t-body{margin:0}
+.nk .tk-tag{margin-bottom:-4px}
+.nk-kuva{width:100%;height:150px;display:flex;align-items:center;justify-content:center;margin:4px 0 8px}
+.nk-kuva img{width:108%;max-width:none;height:100%;object-fit:contain;transform:rotate(-5deg)}
+.ns-top{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:64px;align-items:center}
+.ns{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center}
+.ns::before{content:"";position:absolute;left:50%;top:0;width:300px;height:300px;margin-left:-150px;border-radius:50%;background:var(--yellow)}
+.ns-kuva{position:relative;width:100%;height:300px;display:flex;align-items:center;justify-content:center}
+.ns-kuva img{width:110%;max-width:none;height:70%;object-fit:contain;transform:rotate(-8deg)}
+.ns-txt{position:relative;display:flex;flex-direction:column;align-items:center;gap:4px;margin-top:16px}
+.ns-txt .t-body{margin:0 0 8px}
+.nb{margin:72px calc((1152px - 100vw) / 2) 0;background:var(--yellow)}
+.nb-in{width:1152px;margin:0 auto;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:center;height:380px}
+.nb-txt{display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+.nb-txt .t-h1,.nb-txt .t-lead{margin:0}
+.nb-txt .tk-tag{margin-bottom:-4px}
+.nb-kuva{height:520px;display:flex;align-items:center;justify-content:center;margin:-70px 0}
+.nb-kuva img{width:125%;max-width:none;height:100%;object-fit:contain;transform:rotate(-10deg)}
+.tg-top{display:flex;justify-content:space-between;align-items:center;gap:32px;margin-bottom:24px}
+.tg-h{margin:0;font-family:Poppins,system-ui,sans-serif;font-weight:600;font-size:26px;line-height:1.3;color:var(--maroon)}
+.tg-m{margin:4px 0 0}
+.tuo-nav{display:flex;gap:12px}
+.tuo-nav button{width:52px;height:52px;border-radius:50%;border:1.5px solid var(--maroon);background:var(--white);color:var(--maroon);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;transition:background .2s ease-out,color .2s ease-out}
+.tuo-nav button:hover{background:var(--maroon);color:var(--cream)}
+.tuo-nav button:first-child{opacity:.35}
+.tuo-rail,.tg-pita{list-style:none;margin:0;padding:0;display:flex;gap:24px}
+.tuo-rail{margin-right:calc((1152px - 100vw) / 2)}
+.tk{flex:0 0 320px;display:flex;flex-direction:column;gap:4px}
+.tk.tk-hero{flex:0 0 504px}
+.tg-pita .tk{flex:0 0 240px}
+.tg-pita .tk.tk-hero{flex:0 0 504px}
+.tk-kuva{height:240px;border-radius:20px;background:var(--cream);color:rgba(28,17,17,.32);display:flex;align-items:center;justify-content:center;margin-bottom:12px;overflow:hidden;padding:20px}
+.tk-kuva img{width:100%;height:100%;object-fit:contain;transition:transform .3s cubic-bezier(.32,.72,0,1)}
+.tk:hover .tk-kuva img{transform:scale(1.03)}
+.tk-tag{color:var(--red);font-weight:600}
+.tk-kuva{position:relative;overflow:visible}
+.tk-kuva .leima{position:absolute;top:0;left:-6px;width:80px;height:auto;object-fit:fill;transform:none;z-index:1}
+.tuo-rail .tk-kuva .leima{top:50%;transform:translateY(-90%)}
+.tuo-foot{display:flex;align-items:center;gap:40px;margin-top:36px}
+.tuo-prog{flex:1;height:3px;border-radius:2px;background:rgba(61,0,20,.12);position:relative}
+.tuo-prog i{position:absolute;left:0;top:0;bottom:0;width:34%;border-radius:2px;background:var(--maroon)}
+.tg-txt{flex:1;align-self:center;padding-left:32px;max-width:420px;color:var(--maroon);font-weight:600}
+.ukk .acc .q{cursor:pointer}
+.ukk .acc .q svg{flex:none;color:var(--yellow)}
+.segsec .seg.kuva::after{background:linear-gradient(0deg,rgba(28,17,17,.82) 0%,rgba(28,17,17,0) 55%)}
+.segsec .seg .nw{white-space:nowrap}
+.segsec .seg-nuoli{display:inline-flex;vertical-align:-3px;margin-left:6px;color:var(--yellow);transition:transform .2s cubic-bezier(.32,.72,0,1)}
+.segsec .seg:hover .seg-nuoli{transform:translateX(4px)}
+.segsec .seg-nuoli svg{width:20px;height:20px}
+/* A: teksti kuvan päällä. Korkeus = näkymä miinus header (mallissa 1440 x 900 -näkymä: 900 - 104 = 796 px). */
+.ha{position:relative;height:clamp(560px,calc(var(--fold,800px) - 104px),796px);overflow:hidden;background:var(--maroon);display:flex;align-items:flex-end}
+.ha img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.ha.kuva::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 92% 80% at 24% 100%,rgba(61,0,20,.9) 0%,rgba(61,0,20,.74) 46%,rgba(61,0,20,0) 100%),linear-gradient(to top,rgba(61,0,20,.5) 0%,rgba(61,0,20,0) 30%)}
+.ha .wrap{position:relative;z-index:1;width:100%;padding-bottom:44px}
+.ha .t-h1{color:var(--white);text-shadow:0 2px 28px rgba(61,0,20,.45)}
+.ha .hq{border-top-color:rgba(255,244,213,.32);margin-top:32px}
+.ha .hq-l{color:var(--cream)}
+.ha .hq-l .mat-nuoli{color:var(--yellow)}
+/* B: kuva ylhäällä, aalto leikkaa, teksti vaalealla */
+.hb-kuva{position:relative;height:320px;overflow:hidden}
+.hb-kuva img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.hb-kuva .wv{position:absolute;left:-4px;bottom:-1px;width:calc(100% + 8px);height:64px;color:var(--cream);display:block}
+.hb{background:var(--cream);padding:8px 0 8px}
+.hb .btn{margin-top:32px}
+.hb.tyhja{padding-top:96px}
+
+/* tuotekaruselli (Miska 18.12.2026) */
+.tkr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:64px}.tkr-c{background:var(--white);border-radius:24px;padding:32px 32px 28px;display:flex;flex-direction:column}.tkr .tg-top{margin-bottom:8px}.tkr-s{list-style:none;margin:0;padding:0;display:flex;flex:1;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;cursor:grab;touch-action:pan-x pan-y}.tkr-s::-webkit-scrollbar{display:none}.tkr-s.veto{scroll-snap-type:none;cursor:grabbing;user-select:none}.tkr-s:focus-visible{outline:2px solid var(--maroon);outline-offset:4px;border-radius:20px}.tkr-s .tk{flex:0 0 100%;scroll-snap-align:start}.tkr-s img{-webkit-user-drag:none;user-select:none;pointer-events:none}.tkr-s .tk-kuva{height:400px;background:transparent;padding:16px 24px}.tkr-s .tk-kuva .leima{width:104px;top:24px;left:8px}.tuo .tkr-s .tk-kuva img{object-position:center}.tkr-s .t-card{font-size:26px}.tkr-s .tk-tag{min-height:1.5em}.tkr-foot{display:flex;align-items:center;gap:32px;margin-top:20px;min-height:44px}.tkr-prog i{width:0;animation:tkrp 4s linear forwards}.tkr-tauko .tkr-prog i{animation-play-state:paused}@keyframes tkrp{from{width:0}to{width:100%}}.tkr-p{position:relative;width:52px;height:52px;border-radius:50%;border:1.5px solid var(--maroon);color:var(--maroon);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;flex:none;transition:background .2s ease-out,color .2s ease-out}.tkr-p:hover{background:var(--maroon);color:var(--cream)}.tkr-p input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer}.tkr-p:has(input:focus-visible){outline:2px solid var(--maroon);outline-offset:3px}.tkr-p svg+svg{display:none}.tkr-p:has(input:checked) svg{display:none}.tkr-p:has(input:checked) svg+svg{display:block}.tuo .tkr-txt{margin:32px 0 0;max-width:62ch;color:var(--maroon)}@media (prefers-reduced-motion:reduce){.tkr-prog,.tkr-p{display:none}}
+.ukk-b{background:var(--yellow)}
+.ukk-b .t-h2,.ukk-b .acc .q,.ukk-b .acc .a{color:var(--maroon)}
+.ukk-b .acc{--line:rgba(61,0,20,.2)}
+.ukk-b .acc .q svg{color:var(--maroon)}
+.muut{background:var(--cream)}
+.muut .seg-top{display:block;margin-bottom:56px}
+.muut .t-h2{margin:0}
+.muut .segs{grid-template-columns:repeat(6,minmax(0,1fr));gap:32px}
+.muut .seg{grid-column:span 2;aspect-ratio:auto;height:272px}
+.muut .seg:nth-child(n+4){grid-column:span 3;height:320px}
+
+.mt{background:var(--cream);padding:112px 0 112px}
+.mt .seg-top{display:grid;grid-template-columns:7fr 5fr;gap:80px;align-items:start;margin-bottom:56px}
+.mt .seg-top .t-h2,.mt .seg-top .t-lead{margin:0;color:var(--maroon)}
+.mt-g{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.mt-g>li{display:grid;grid-row:span 4;grid-template-rows:subgrid;row-gap:0;color:var(--maroon)}
+.mt-kuva{aspect-ratio:3/4;border-radius:20px;background:#e8e6e1;color:rgba(61,0,20,.35);display:flex;align-items:center;justify-content:center;margin-bottom:24px}
+.mt-g .tg-h{margin:0;color:var(--maroon)}
+.mt-g .t-small{margin:8px 0 0;color:rgba(61,0,20,.78)}
+.mt-l{list-style:disc;align-self:start;margin:16px 0 0;padding:16px 0 0 18px;border-top:1px solid rgba(61,0,20,.14);font-family:Poppins,system-ui,sans-serif;font-size:15px;line-height:1.7;color:var(--maroon)}
+.mt-l li::marker{color:var(--red)}
+.mt-cta{margin-top:56px}
+
+.vt{position:relative}
+.vt-wv{position:absolute;left:-4px;bottom:-1px;width:calc(100% + 8px);height:56px;color:var(--maroon);display:block}
+.kb{background:var(--yellow);padding:112px 0 112px}
+.kb .seg-top{display:grid;grid-template-columns:7fr 5fr;gap:80px;align-items:start;margin-bottom:56px}
+.kb .seg-top .t-h2{margin:0;color:var(--maroon)}
+.kb .seg-top .t-lead{margin:0;color:var(--maroon)}
+.kb-g{display:grid;grid-template-columns:minmax(0,4fr) 72px minmax(0,7fr);gap:24px;align-items:stretch}
+.kb-v{display:flex;gap:12px;min-height:520px}
+.kb-v button{position:relative;flex:1 1 0;min-width:0;padding:0;border:0;border-radius:24px;overflow:hidden;cursor:pointer;background:rgba(61,0,20,.12);font:inherit;text-align:left;transition:flex-grow .8s cubic-bezier(.32,.72,0,1),background-color .3s}
+.kb-v button.on{flex-grow:4;cursor:default}
+.kb-v button[data-kb=pita].on{background:var(--yellow)}
+.kb-v button:not(.on):hover{flex-grow:1.35}
+.kb-v button[data-kb=pita]:not(.on):hover{background:rgba(61,0,20,.2)}
+.kb-v button:focus-visible{outline:3px solid var(--maroon);outline-offset:3px}
+.kb-v img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+.kb-v button[data-kb=panini]::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(28,17,17,.82) 0%,rgba(28,17,17,0) 45%)}
+.kb-v img.kb-pak{inset:48px 24px 96px;width:calc(100% - 48px);height:calc(100% - 144px);object-fit:contain;transform:rotate(-12deg);transition:transform .8s cubic-bezier(.32,.72,0,1)}
+.kb-v button:not(.on) img.kb-pak{inset:32px 4px auto;width:calc(100% - 8px);height:46%;transform:rotate(-8deg) scale(1.25)}
+.kb-l{position:absolute;z-index:1;left:24px;bottom:24px;font-family:Poppins,system-ui,sans-serif;font-size:26px;font-weight:600;line-height:1;color:var(--maroon);white-space:nowrap;transform-origin:0 100%;transition:transform .8s cubic-bezier(.32,.72,0,1),left .8s cubic-bezier(.32,.72,0,1)}
+.kb-v button[data-kb=panini] .kb-l{color:var(--cream)}
+.kb-v button:not(.on) .kb-l{left:50%;transform:translate(13px,-4px) rotate(-90deg)}
+.kb-v button:not(.on):hover .kb-l{transform:translate(13px,-12px) rotate(-90deg)}
+@media (prefers-reduced-motion:reduce){.kb-v button,.kb-l,.kb-v img.kb-pak{transition:none}}
+.kb-plus{display:flex;align-items:center;justify-content:center;color:var(--maroon)}
+.kb-ll{display:flex;flex-direction:column}.kb-ll .kb-x-l{flex:1}.kb-x-l[hidden]{display:none}
+.kb-x-l{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:16px}
+.kb-x-l li{flex:1;display:grid;grid-template-columns:140px minmax(0,1fr) auto;gap:24px;align-items:center;background:var(--cream);border-radius:20px;padding:16px 28px 16px 16px;color:var(--maroon)}
+.kb-kp{aspect-ratio:1/1;border-radius:12px;background:#e8e6e1;color:rgba(61,0,20,.35);display:flex;align-items:center;justify-content:center}
+.kb-kp svg{width:32px;height:32px}
+.kb-x{margin:0}
+.kb-s{margin:4px 0 0;font-family:Poppins,system-ui,sans-serif;font-size:15px;font-weight:600;line-height:1.4}
+.kb .t-small{margin:6px 0 0;color:rgba(61,0,20,.72)}
+.kb-h{font-family:Poppins,system-ui,sans-serif;font-size:20px;font-weight:600;white-space:nowrap}
+.kb-ex{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:48px}
+.kb-e{display:grid;grid-template-columns:200px minmax(0,1fr);gap:28px;align-items:center;background:var(--cream);border-radius:20px;padding:16px 28px 16px 16px;color:var(--maroon)}
+.kb-e .kb-kp{aspect-ratio:4/3}
+.kb-e .t-card{margin:0}
+.kb-e .t-small{margin:4px 0 12px}
+
+.pk{position:relative}
+.pk-wv{position:absolute;left:-4px;bottom:-1px;width:calc(100% + 8px);height:56px;color:var(--cream);display:block}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.vt{background:var(--cream);padding:112px 0 112px}
+.vt .seg-top{display:grid;grid-template-columns:7fr 5fr;gap:80px;align-items:start;margin-bottom:56px}
+.vt .seg-top .t-h2{margin:0;color:var(--maroon)}
+.vt .seg-top .t-lead{margin:0;color:var(--maroon)}
+.vt-t{width:100%;border-collapse:separate;border-spacing:0;table-layout:fixed;font-family:Poppins,system-ui,sans-serif;color:var(--maroon)}
+.vt-t col.k{width:168px}
+.vt-t th,.vt-t td{padding:18px 20px;text-align:left;vertical-align:top;border-bottom:1px solid rgba(61,0,20,.14)}
+.vt-t thead th{vertical-align:bottom;padding-top:24px;padding-bottom:24px}
+.vt-t thead td{border-bottom:1px solid rgba(61,0,20,.14)}
+.vt-t tbody th{font-size:15px;font-weight:600;color:rgba(61,0,20,.72)}
+.vt-t tbody tr:last-child th,.vt-t tbody tr:last-child td{border-bottom:0}
+.vt-kuva{height:120px;border-radius:16px;background:#e8e6e1;color:rgba(61,0,20,.35);display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.vt-kuva svg{width:32px;height:32px}
+.vt-t thead .t-card{display:block;margin:0}
+.vt-s{display:block;margin-top:4px;font-size:15px;font-weight:600;color:var(--red)}
+.vt-t td.num{font-size:20px;font-weight:600;white-space:nowrap}
+.vt-t td.tx{font-size:15px;line-height:1.5;color:rgba(61,0,20,.82)}
+.vt-t td.no{font-size:15px;color:rgba(61,0,20,.5)}
+.vt-t td.ok svg{display:block;color:var(--maroon)}
+.vt-t .on{box-shadow:inset 2px 0 var(--red),inset -2px 0 var(--red)}
+.vt-t thead th.on{border-radius:20px 20px 0 0;box-shadow:inset 2px 0 var(--red),inset -2px 0 var(--red),inset 0 2px var(--red)}
+.vt-t tbody tr:last-child td.on{border-radius:0 0 20px 20px;box-shadow:inset 2px 0 var(--red),inset -2px 0 var(--red),inset 0 -2px var(--red)}
+
+.il{position:relative}
+.il-wv{position:absolute;left:-4px;bottom:-1px;width:calc(100% + 8px);height:56px;color:var(--maroon);display:block}
+.pk{background:var(--maroon);padding:64px 0 144px}
+.pk .wrap{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:80px;align-items:stretch}
+.pk .pk-txt .t-h2{margin:0;color:var(--yellow)}
+.pk .pk-txt .t-lead{margin:20px 0 0;color:var(--cream)}
+.pk-l{display:grid;gap:28px;list-style:none;margin:48px 0 48px;padding:0}
+.pk-l li{display:grid;grid-template-columns:44px 1fr;gap:24px;align-items:center}
+.pk-l svg{display:block;color:var(--yellow)}
+.pk-l .t-card{margin:0;color:var(--cream);font-size:26px;line-height:1.3}
+.pk-l .t-body{margin:4px 0 0;color:rgba(255,244,213,.78)}
+.pk-kuva{min-height:520px;border-radius:24px;background:#e8e6e1;color:rgba(61,0,20,.35);display:flex;align-items:center;justify-content:center}
+
+.il{background:var(--cream);padding:96px 0 144px}
+.il .wrap{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:80px;align-items:stretch}
+.il-kuva{min-height:480px;border-radius:24px;background:#e8e6e1;color:rgba(61,0,20,.35);display:flex;align-items:center;justify-content:center}
+.il .il-txt .t-h2{margin:0;color:var(--maroon)}
+.il .il-txt .t-lead{margin:20px 0 0;color:var(--maroon)}
+.il-s{list-style:none;margin:40px 0 0;padding:0}
+.il-s li{display:grid;grid-template-columns:28px 1fr;gap:24px;padding:0 0 24px;position:relative}
+.il-s li:last-child{padding-bottom:0}
+.il-s li::before{content:"";position:absolute;left:13px;top:30px;bottom:2px;width:2px;background:rgba(61,0,20,.22)}
+.il-s li:last-child::before{display:none}
+.il-p{width:28px;height:28px;border-radius:50%;border:2px solid var(--maroon);background:var(--cream);box-sizing:border-box}
+.il-s li:last-child .il-p{background:var(--yellow)}
+.il-s .tg-h{margin:0;color:var(--maroon)}
+.il-s .t-body{margin:4px 0 0;color:rgba(61,0,20,.78)}
+.il-nav{display:flex;align-items:center;gap:24px;margin-top:48px}
+.il-nav .tuo-nav button:first-child{opacity:1}
+
+.bh{position:relative;background:var(--maroon);padding:64px 0 112px}
+.bh .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:64px;align-items:stretch}
+.bh-txt{display:flex;flex-direction:column;align-items:flex-start;padding:24px 0}
+.bh .t-h1{margin:0;color:var(--cream);font-size:48px;max-width:none;text-wrap:pretty}
+.bh .bh-txt .bh-lead{margin:24px 0 32px;color:var(--cream)}
+.bh-c{align-self:stretch;max-width:560px;background:var(--cream);border-radius:20px;margin:0 0 32px;overflow:hidden}
+.bh-c ul{list-style:none;margin:0;padding:0}
+.bh-c li{display:grid;grid-template-columns:40px 80px 1fr 1fr;column-gap:20px;align-items:center;padding:18px 24px;color:var(--maroon)}
+.bh-c li+li{border-top:1px solid rgba(61,0,20,.14)}
+.bh-ik{display:flex;color:var(--red);--ikoni-toissi:var(--yellow-h);--ikoni-toissi-opacity:1}
+.bh-ik svg{width:40px;height:40px}
+.bh-c .t-card{margin:0}
+.bh-f{display:flex;flex-direction:column;font-family:Poppins,system-ui,sans-serif;font-size:15px;line-height:1.35;color:rgba(61,0,20,.72)}
+.bh-f b{font-size:22px;font-weight:700;line-height:1.2;color:var(--maroon);white-space:nowrap}
+.bh-0{margin:0;padding:16px 24px;background:var(--yellow);display:flex;align-items:baseline;gap:10px;font-family:Poppins,system-ui,sans-serif;font-size:15px;color:var(--maroon)}
+.bh-0 b{font-size:22px;font-weight:700}
+.bh-kuva{border-radius:24px;overflow:hidden;min-height:620px}
+.bh-kuva img{width:100%;height:100%;object-fit:cover;display:block}
+</style></head><body><div class="k"><header class="hd"><div class="wrap"><a href="index.html"><img src="https://mrpanini.fi/app/themes/mrpanini-fi/build/images/logo.png" alt="Mr. Panini"></a><nav class="nav" aria-label="Päävalikko"><span>Tuotteet</span><span>Meistä</span><span>Yhteystiedot</span><span class="on">Jälleenmyyjäksi</span><span class="lang">FI</span></nav></div></header><section class="bh" aria-labelledby="h1"><div class="wrap"><div class="bh-txt"><h1 class="t-h1" id="h1">Nopeasti valmistuva tuote tukee myyntiä, kun kysyntä on kovimmillaan</h1><p class="t-lead bh-lead">Mr. Panini tapahtumiin ja areenoille.</p><div class="bh-c"><ul><li><span class="bh-ik"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" aria-hidden="true" focusable="false" class="fa-ikoni"><path fill="var(--ikoni-toissi,currentColor)" opacity="var(--ikoni-toissi-opacity,.4)" d="M55 376.7L66.8 373.7L75.9 366.1L83.1 354.9L90.3 344L99.6 336.8L111.7 334.2L125.1 334L137.7 332.2L147.7 326.1L155.2 315.7L162.1 304.2L170.7 295.6L182 291.7L195.2 291.2L208.3 290.3L219.1 285.6L227.3 276.3L234.2 264.8L242 254.9L252.5 249.6L265.3 248.3L278.7 248L290.3 244.7L299.2 236.7L306.3 225.5L313.6 214.7L323.2 207.8L335.4 205.5L348.9 205.4L361.3 203.4L371 196.8L378.4 186.2L385.4 174.8L394.2 166.5L405.7 163L419 162.6L431.9 161.5L442.5 156.5L450.5 146.9L457.4 135.3L476.6 168.5L466.3 174.1L459.6 186L454.1 199.9L446.6 210.4L435.2 214.1L420.8 212.6L406.3 211L394.8 214.5L387.1 224.7L381.6 238.6L375 250.7L364.9 256.5L351.1 256.2L336.3 254L323.7 255.6L314.9 263.8L309 277.1L303.1 290.3L294.2 298.3L281.4 299.6L266.6 297.4L252.9 297.3L242.9 303.4L236.4 315.6L230.9 329.5L223.1 339.5L211.4 342.7L196.9 341L182.6 339.6L171.3 343.6L163.9 354.3L158.5 368.3L151.7 379.9L141.2 385.3L127.3 384.6L112.5 382.5L100.1 384.5L91.7 393.3L85.9 406.8L79.9 419.8Z"/><path fill="var(--ikoni-ensi,currentColor)" d="M26.3 286.5L21.2 275.2L18.4 263.1L18 250.7L20 238.5L24.4 226.9L30.9 216.4L39.4 207.4L49.4 200.2L311.2 49L322.5 43.9L334.6 41.1L346.9 40.7L359.2 42.7L370.7 47.1L381.3 53.6L390.3 62.1L397.5 72.2L413.3 99.5L414.6 102.3L415.3 105.3L415.4 108.4L414.9 111.5L413.8 114.4L412.2 117L410 119.3L407.5 121.1L63.7 319.6L60.9 320.9L57.9 321.6L54.8 321.7L51.7 321.2L48.8 320.1L46.2 318.4L43.9 316.3L42.1 313.8ZM112 265.6L155 240.8L98.8 197.7L55.8 222.5ZM214.6 206.4L257.5 181.6L201.4 138.5L158.4 163.3ZM317.1 147.2L360.1 122.4L303.9 79.3L261 104.1ZM125.8 445.2L124.7 442.8L124.1 440.2L124 437.6L124.5 434.9L125.4 432.5L126.8 430.2L128.6 428.3L130.8 426.7L466.8 232.7L469.2 231.6L471.8 231L474.4 230.9L477 231.4L479.5 232.3L481.8 233.7L483.7 235.5L485.3 237.7L488.6 243.5L491.9 250.8L493.7 258.5L494 266.5L492.7 274.4L489.9 281.8L485.7 288.6L480.3 294.4L473.8 299L184.7 465.9L177.4 469.2L169.7 471L161.7 471.3L153.8 470L146.4 467.2L139.6 463L133.8 457.5L129.2 451.1Z"/></svg></span><b class="t-card">Panini</b><span class="bh-f"><b>7 vrk</b>säilyvyys</span><span class="bh-f"><b>1-1,5 min</b>turbouunissa</span></li><li><span class="bh-ik"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" aria-hidden="true" focusable="false" class="fa-ikoni"><path fill="var(--ikoni-toissi,currentColor)" opacity="var(--ikoni-toissi-opacity,.4)" d="M152.6 407.1L67.5 361.9L58.6 355.2L52.3 346.1L49.1 335.6L49.3 324.5L52.9 314.1L59.5 305.2L68.6 298.9L79.2 295.6L90.2 295.8L100.7 299.4L123.7 311.7L114.9 305L108.5 296L105.3 285.4L105.5 274.4L109.1 263.9L115.8 255.1L124.8 248.7L135.4 245.5L146.4 245.7L156.9 249.3L133.8 237L125 230.4L118.7 221.3L115.4 210.7L115.6 199.7L119.2 189.2L125.9 180.4L134.9 174.1L145.5 170.8L156.6 171L167 174.6L190.1 186.9L181.3 180.2L174.9 171.2L171.7 160.6L171.9 149.5L175.5 139.1L182.1 130.2L191.2 123.9L201.8 120.7L212.8 120.9L223.3 124.5L200.2 112.2L191.4 105.6L185 96.5L181.8 85.9L182 74.9L185.6 64.4L192.3 55.6L201.3 49.2L211.9 46L222.9 46.2L233.4 49.8L318.5 95Z"/><path fill="var(--ikoni-ensi,currentColor)" d="M356.4 87.9L370 95.9L383 104.8L395.2 114.8L406.6 125.7L417.1 137.5L426.6 150L435.2 163.3L442.6 177.2L449 191.6L454.2 206.5L458.2 221.8L461 237.3L462.6 253L462.9 268.7L462 284.5L459.9 300.1L456.6 315.5L452 330.6L446.3 345.3L439.5 359.5L431.5 373.1L422.5 386.1L412.5 398.3L401.6 409.7L389.9 420.2L377.3 429.7L364.1 438.2L350.2 445.7L335.7 452.1L320.9 457.3L305.6 461.3L290.1 464.1L274.4 465.7L258.6 466L242.9 465.1L227.3 463L211.9 459.6L196.8 455.1L182.1 449.4L167.9 442.5Z"/></svg></span><b class="t-card">Pita</b><span class="bh-f"><b>5 vrk</b>säilyvyys</span><span class="bh-f"><b>2 min</b>mikrossa</span></li></ul><p class="bh-0"><b>0 €</b>konseptimaksu kummallekin</p></div><a class="btn" href="#lomake">Pyydä myyntipaketti</a></div><div class="bh-kuva"><img src="kuvat/seg-tapahtumat.jpg" alt="Paninit myyntitiskillä areenan käytävällä"></div></div></section><section class="il" aria-labelledby="il-h"><div class="wrap"><div class="il-kuva" role="img" aria-label="Kuva myyntipaikasta (Tapahtumat ja areenat), jossa Mr. Panini on myynnissä"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg></div><div class="il-txt"><h2 class="t-h2" id="il-h">Ruuhkaikkunoihin suunniteltu myyntipaketti</h2><p class="t-lead">Mr. Paninin ratkaisussa korostuvat nopeus, kapasiteetti ja lisämyyntiä tuovat kombot.</p><ol class="il-s"><li><span class="il-p" aria-hidden="true"></span><div><h3 class="tg-h">Myynti tapahtuu ruuhkapiikeissä</h3><p class="t-body">Turbouuni sopii suuriin myyntipisteisiin ja ruuhkahuippuihin.</p></div></li><li><span class="il-p" aria-hidden="true"></span><div><h3 class="tg-h">Turbouuni tarjoaa kapasiteettia</h3><p class="t-body">Voit lämmittää 1-3 paninia syöntivalmiiksi 1-1,5 minuutissa.</p></div></li><li><span class="il-p" aria-hidden="true"></span><div><h3 class="tg-h">Helppo syödä seisaaltaan</h3><p class="t-body">Mr. Paninin tuotteet on helppo syödä myös silloin, kun pöytiä ei ole.</p></div></li><li><span class="il-p" aria-hidden="true"></span><div><h3 class="tg-h">Helpota ostopäätöstä komboilla</h3><p class="t-body">Valmiiksi mietityt ja houkuttelevasti hinnoitellut kombot panevat vauhtia myyntijonoon.</p></div></li></ol></div></div><svg class="il-wv" viewBox="0 0 1440 107" preserveAspectRatio="none" aria-hidden="true"><path d="M905.127 43.4009C982.595 43.4009 994.654 2.74847 1064.74 2.74847C1157.77 2.74847 1169.21 45.5079 1224.26 37.0797C1279.97 28.537 1289.14 7.9474 1341.94 7.9474C1394.74 7.9474 1418.61 30.0944 1439.51 39.4158V213.66L1.32959 213.66C-0.733765 140.303 0.206299 39.4158 0.206299 39.4158C0.206299 39.4158 4.35583 28.1705 46.7006 16.8337C93.791 4.23715 125.246 6.68775 159.177 14.635L199.985 30.7357C232.426 38.3394 264.339 41.2022 296.161 31.2853C321.999 23.2235 353.545 4.00812 384.794 2.74847C474.183 -0.778557 525.606 38.5913 587.92 37.0797C644.273 35.7285 675.429 -0.0227661 741.411 -0.0227661C832.566 -0.0227661 852.534 43.378 905.104 43.378" fill="currentColor"/></svg></section><section class="pk" aria-labelledby="pk-h"><div class="wrap"><div class="pk-txt"><h2 class="t-h2" id="pk-h">Räätälöimme myyntipaketin tarpeidesi mukaan</h2><p class="t-lead">Myynnin aloittaminen onnistuu olemassa olevilla kalusteilla ja laitteilla.</p><ul class="pk-l"><li><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><h3 class="t-card">Laite nykyisten laitteidesi mukaan</h3><p class="t-body">Mikroaaltouuni, airfryer, leipägrilli/parila tai turbouuni</p></div></li><li><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><h3 class="t-card">Valmiit kombot</h3><p class="t-body">Panini, virvoitusjuoma, energiajuoma ja olut</p></div></li><li><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><h3 class="t-card">Maksuton markkinointimateriaali</h3><p class="t-body">Vitriinitarra, kombomainos ja hinnasto</p></div></li></ul><a class="btn" href="#lomake">Pyydä myyntipaketti</a></div><div class="pk-kuva" role="img" aria-label="Kuva myyntipaketista myyntipaikan tiskillä"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg></div></div><svg class="pk-wv" viewBox="0 0 1440 107" preserveAspectRatio="none" aria-hidden="true"><path d="M905.127 43.4009C982.595 43.4009 994.654 2.74847 1064.74 2.74847C1157.77 2.74847 1169.21 45.5079 1224.26 37.0797C1279.97 28.537 1289.14 7.9474 1341.94 7.9474C1394.74 7.9474 1418.61 30.0944 1439.51 39.4158V213.66L1.32959 213.66C-0.733765 140.303 0.206299 39.4158 0.206299 39.4158C0.206299 39.4158 4.35583 28.1705 46.7006 16.8337C93.791 4.23715 125.246 6.68775 159.177 14.635L199.985 30.7357C232.426 38.3394 264.339 41.2022 296.161 31.2853C321.999 23.2235 353.545 4.00812 384.794 2.74847C474.183 -0.778557 525.606 38.5913 587.92 37.0797C644.273 35.7285 675.429 -0.0227661 741.411 -0.0227661C832.566 -0.0227661 852.534 43.378 905.104 43.378" fill="currentColor"/></svg></section><section class="vt" id="val" aria-labelledby="vt-h"><div class="wrap"><div class="seg-top"><h2 class="t-h2" id="vt-h">Valitse sopiva lämmitystapa</h2><p class="t-lead">Voit käyttää tuotteidemme lämmittämiseen laitetta, joka pisteessäsi jo on. Vertaile erilaisia lämmitystapoja ja valitse omaan myyntipaikkaasi sopiva.</p></div><table class="vt-t"><caption class="sr">Valmistustapojen vertailu</caption><colgroup><col class="k"><col><col><col><col></colgroup><thead><tr><td></td><th scope="col"><div class="vt-kuva" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg></div><span class="t-card">Mikro</span></th><th scope="col"><div class="vt-kuva" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg></div><span class="t-card">Airfryer</span></th><th scope="col"><div class="vt-kuva" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg></div><span class="t-card">Leipägrilli / parila</span></th><th scope="col" class="on"><div class="vt-kuva" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg></div><span class="t-card">Turbouuni</span><span class="vt-s">Suosittelemme tapahtumiin</span></th></tr></thead><tbody><tr><th scope="row">Panini</th><td class="num">Ei</td><td class="ok"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span class="sr">Sopii</span></td><td class="ok"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span class="sr">Sopii</span></td><td class="on ok"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span class="sr">Sopii</span></td></tr><tr><th scope="row">Pita</th><td class="ok"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span class="sr">Sopii</span></td><td class="ok"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span class="sr">Sopii</span></td><td class="num">Ei</td><td class="on ok"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span class="sr">Sopii</span></td></tr><tr><th scope="row">Kerralla</th><td class="num">1-2 pitaa</td><td class="num">1-3 paninia</td><td class="num">1-3 paninia</td><td class="on num">1-3 paninia</td></tr><tr><th scope="row">Valmis</th><td class="num">2 min</td><td class="num">4-6 min</td><td class="num">3-5 min</td><td class="on num">1-1,5 min</td></tr><tr><th scope="row">Sopii, kun</th><td class="tx">Voit myydä myös ilman keittiötä.</td><td class="tx">Riittää, kun myynti on maltillista.</td><td class="tx">Riittää pieneen tai keskisuureen menekkiin</td><td class="on tx">Pysyt kysynnän tahdissa myös ruuhkapiikeissä.</td></tr><tr><th scope="row">Lisätietoa</th><td class="num"></td><td class="tx">Valitse uunimallinen airfryer, niin saat kerralla valmiiksi useamman kokonaisen paninin.</td><td class="tx">Voit ostaa Hendin valurautaparilan meiltä hintaan 300 € + alv.</td><td class="on tx">Esimerkiksi Primulator tai Metos.</td></tr></tbody></table></div></section><section class="kb" id="komb" aria-labelledby="kb-h"><div class="wrap"><div class="seg-top"><h2 class="t-h2" id="kb-h">Keskiostosta kasvattavat kombot</h2><p class="t-lead">Tarjoa asiakkaillesi komboja, jotka sujuvoittavat asiointia ja tuovat lisämyyntiä.</p></div><div class="kb-g"><div class="kb-v" role="group" aria-label="Valitse tuote"><button type="button" class="on" aria-pressed="true" data-kb="panini"><img src="kuvat/panini-kioski.jpg" alt=""><span class="kb-l">Panini</span></button><button type="button" aria-pressed="false" data-kb="pita"><img class="kb-pak" src="kuvat/tuotteet/pita-kebab.png" alt=""><span class="kb-l">Pita</span></button></div><div class="kb-plus"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></div><div class="kb-ll"><ul class="kb-x-l" data-kb="panini"><li><div class="kb-kp" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg></div><div><h3 class="t-card kb-x">Mr. Panini &amp; virvoitusjuoma</h3><p class="t-small">Myös kivennäisvedellä.</p></div><span class="kb-h">7,50-9,90 €</span></li><li><div class="kb-kp" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg></div><div><h3 class="t-card kb-x">Mr. Panini &amp; energiajuoma</h3><p class="t-small">Juomapainotteinen kombo.</p></div><span class="kb-h">8,50-11,00 €</span></li><li><div class="kb-kp" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg></div><div><h3 class="t-card kb-x">Mr. Panini &amp; olut</h3><p class="t-small">Elämykselliseen hetkeen.</p></div><span class="kb-h">14,90-17,90 €</span></li></ul><ul class="kb-x-l" data-kb="pita" hidden><li><div class="kb-kp" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg></div><div><h3 class="t-card kb-x">Mr. Panini Pita &amp; juoma</h3><p class="t-small">Päivä- ja iltapaikkoihin.</p></div><span class="kb-h">9,90-11,50 €</span></li><li><div class="kb-kp" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg></div><div><h3 class="t-card kb-x">Mr. Panini Pita &amp; ranskalaiset</h3><p class="t-small">Lämmin ateria yhdellä tilauksella.</p></div><span class="kb-h">10,90-12,90 €</span></li><li><div class="kb-kp" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg></div><div><h3 class="t-card kb-x">Tuunattu pita</h3><p class="t-small">Täytä pita esimerkiksi kasviksilla, niin saat siitä lisämyyntiä.</p></div><span class="kb-h">+1,00-2,00 €</span></li></ul></div></div><div class="kb-ex"><div class="kb-e"><div class="kb-kp" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg></div><div><h3 class="t-card">Mr. Panini</h3><p class="t-small">Sellaisenaan.</p><span class="kb-h">6,50-7,50 €</span></div></div><div class="kb-e"><div class="kb-kp" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg></div><div><h3 class="t-card">Jr. Panini</h3><p class="t-small">Puolikas.</p><span class="kb-h">3,90-4,50 €</span></div></div></div></div></section><script>(function(){var v=document.querySelector(".kb-v");if(!v)return;v.addEventListener("click",function(e){var b=e.target.closest("button[data-kb]");if(!b||b.classList.contains("on"))return;v.querySelectorAll("button[data-kb]").forEach(function(x){var on=x===b;x.classList.toggle("on",on);x.setAttribute("aria-pressed",on)});document.querySelectorAll(".kb-x-l[data-kb]").forEach(function(l){l.hidden=l.dataset.kb!==b.dataset.kb})})})()</script><section class="mt" id="pos" aria-labelledby="mt-h"><div class="wrap"><div class="seg-top"><h2 class="t-h2" id="mt-h">Markkinointimateriaalit sinne, missä ostopäätös syntyy</h2><p class="t-lead">Saat Mr. Paninilta tuotteiden lisäksi valmiit materiaalit niiden myymiseen.</p></div><ul class="mt-g"><li><div class="mt-kuva" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg></div><h3 class="tg-h">Kylmävitriinissä</h3><p class="t-small">Asiakas näkee tuotteen vitriinissä. Markkinointimateriaalit auttavat ostopäätöksen tekemisessä.</p><ul class="mt-l"><li>Taktinen vitriinitarra</li><li>A5 kombomainos</li><li>Digi kombomainos</li></ul></li><li><div class="mt-kuva" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg></div><h3 class="tg-h">Kulkureitin varrella</h3><p class="t-small">Asiakkaan kiinnostus herätetään kulkuväylille tai muille asiointialueille sijoitetuilla markkinointimateriaaleilla.</p><ul class="mt-l"><li>A5 tuotemainos</li><li>50x70 kombomainos</li><li>A5 hinnasto</li></ul></li><li><div class="mt-kuva" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg></div><h3 class="tg-h">Tiskillä</h3><p class="t-small">Markkinointimateriaalit myyntitiskillä, kun asiakas on jo ostamassa, tarjoavat otollisen lisämyyntimahdollisuuden.</p><ul class="mt-l"><li>Digihinnasto</li><li>Digi kombomainos</li><li>Tiskialusta</li><li>A5 kombomainos</li></ul></li><li><div class="mt-kuva" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg></div><h3 class="tg-h">Pöydässä</h3><p class="t-small">Markkinointimateriaalit pöytiin, joissa asiakkaat viettävät aikaansa. Ostopäätös syntyy seurustelun lomassa.</p><ul class="mt-l"><li>2-puolinen pöytäständi A5</li><li>A5 kombotarjous</li><li>Digi kombotarjous</li><li>A5 hinnasto</li></ul></li></ul><div class="mt-cta"><a class="btn" href="#">Lataa materiaalit materiaalipankista</a></div></div></section><section class="ukk ukk-b" aria-labelledby="ukk-h"><div class="wrap"><h2 class="t-h2" id="ukk-h">Kysymyksiä ja vastauksia Mr.&nbsp;Paninin jälleenmyynnistä</h2><div class="acc"><div class="it"><div class="q">Mikä laite sopii tapahtumaan parhaiten? <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></div></div><div class="it"><div class="q">Maksaako konsepti jotain? <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/></svg></div><p class="a">Konseptimaksu on 0 €, ja markkinointimateriaali on maksutonta.</p></div><div class="it"><div class="q">Voiko ensin kokeilla pienellä erällä? <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></div></div><div class="it"><div class="q">Tarvitaanko keittiö? <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></div></div><div class="it"><div class="q">Kuinka kauan paninit säilyvät? <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></div></div></div></div></section><section class="askel" id="alkuun" aria-labelledby="alku-h"><div class="wrap"><h2 class="t-h2" id="alku-h">Kolme askelta ensimmäiseen myyntiin</h2><ol class="steps"><li><span class="as-no" aria-hidden="true">1</span><h3 class="tg-h">Ota yhteyttä</h3><p class="t-body">Kerro myyntipaikastasi lomakkeella tai sähköpostilla.</p></li><li><span class="as-no" aria-hidden="true">2</span><h3 class="tg-h">Sovitaan ratkaisu</h3><p class="t-body">Räätälöidään sinulle sopiva valmistustapa, valikoima, kombot ja markkinointimateriaalit puhelimessa tai tapaamisessa.</p></li><li><span class="as-no" aria-hidden="true">3</span><h3 class="tg-h">Tilaa tuotteet ja aloita myyminen</h3><p class="t-body">Hanki Mr. Paninin tuotteet tukusta tai suoraan meiltä ja aloita myyminen.</p></li></ol></div><div class="wrap cta" id="lomake"><div><h2 class="t-h2" id="cta-h">Kiinnostaako lisämyynti Mr. Paninin avulla?</h2><p class="t-lead">Jätä yhteystietosi, niin myyntiedustajamme vastaa sähköpostilla ja sopii kanssasi puhelun tai tapaamisen. Yhteydenotto ei sido sinua mitenkään.</p><div class="rep"><div class="rep-kuva"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg></div><div><p class="t-small rep-r">Myyntiedustaja</p><p class="tg-h rep-n">Elina Kovanen</p><a class="t-body rep-m" href="mailto:elina.kovanen@panini.fi">elina.kovanen@panini.fi</a></div></div></div><form class="form" onsubmit="return false"><div class=""><label class="t-small">Yritys *</label><div class="fld "></div></div><div class=""><label class="t-small">Paikkakunta *</label><div class="fld "></div></div><div class="full"><label class="t-small">Nimi *</label><div class="fld "></div></div><div class=""><label class="t-small">Puhelin</label><div class="fld "></div></div><div class=""><label class="t-small">Sähköposti *</label><div class="fld "></div></div><div class="full"><label class="t-small">Viesti (vapaaehtoinen)</label><div class="fld area"></div></div><div class="full"><button type="submit" class="btn">Ottakaa minuun yhteyttä</button></div></form></div></section><section class="segsec muut" aria-labelledby="muut-h"><div class="wrap"><div class="seg-top"><h2 class="t-h2" id="muut-h">Ratkaisu myös muille myyntipaikoille</h2></div><div class="segs"><a class="seg kuva" href="kahvilat.html"><img src="kuvat/seg-kahvilat.jpg" alt="Panini ja kahvi kahvilan pöydässä"><h3 class="t-card">Kahvilat ja <span class="nw">ruokaravintolat<span class="seg-nuoli"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></h3></a><a class="seg kuva" href="baarit.html"><img src="kuvat/seg-baarit.jpg" alt="Paninit ja olut baarin pöydässä"><h3 class="t-card">Baarit, pubit ja <span class="nw">viihdepaikat<span class="seg-nuoli"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></h3></a><a class="seg kuva" href="kioskit.html"><img src="kuvat/seg-kioskit.jpg" alt="Panini kioskin luukulla järven rannalla"><h3 class="t-card">Kioskit ja <span class="nw">kanttiinit<span class="seg-nuoli"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></h3></a><a class="seg kuva" href="liikunta.html"><img src="kuvat/seg-liikunta.jpg" alt="Panini laskettelurinteen laidalla"><h3 class="t-card">Liikunta- ja <span class="nw">elämyskohteet<span class="seg-nuoli"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></h3></a><a class="seg kuva" href="matkailu.html"><img src="kuvat/seg-matkailu.jpg" alt="Panini ja kahvi huoltoaseman ikkunapöydässä"><h3 class="t-card">Matkailu, liikenne ja <span class="nw">majoitus<span class="seg-nuoli"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></h3></a></div></div></section><footer class="ft" role="contentinfo"><svg class="ft-wv" viewBox="0 0 1440 107" preserveAspectRatio="none" aria-hidden="true"><path d="M905.127 43.4009C982.595 43.4009 994.654 2.74847 1064.74 2.74847C1157.77 2.74847 1169.21 45.5079 1224.26 37.0797C1279.97 28.537 1289.14 7.9474 1341.94 7.9474C1394.74 7.9474 1418.61 30.0944 1439.51 39.4158V213.66L1.32959 213.66C-0.733765 140.303 0.206299 39.4158 0.206299 39.4158C0.206299 39.4158 4.35583 28.1705 46.7006 16.8337C93.791 4.23715 125.246 6.68775 159.177 14.635L199.985 30.7357C232.426 38.3394 264.339 41.2022 296.161 31.2853C321.999 23.2235 353.545 4.00812 384.794 2.74847C474.183 -0.778557 525.606 38.5913 587.92 37.0797C644.273 35.7285 675.429 -0.0227661 741.411 -0.0227661C832.566 -0.0227661 852.534 43.378 905.104 43.378" fill="currentColor"/></svg><div class="wrap"><div class="ft-logo"><img src="https://mrpanini.fi/app/themes/mrpanini-fi/build/images/logo.png" alt="Mr. Panini" width="100" height="100"><p class="ft-h">Mr. Panini</p><div class="ft-some"><a href="https://www.facebook.com/MrPanini/" aria-label="Mr. Panini Facebookissa"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v8h4v-8H17l.5-4h-4V8.8c0-.5.3-.8.5-.8z" fill="currentColor"/></svg></a><a href="https://www.instagram.com/mrpaninisuomi/" aria-label="Mr. Panini Instagramissa"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3.6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="16.9" cy="7.1" r="1.1" fill="currentColor"/></svg></a><a href="https://www.youtube.com/channel/UCFplz0pi9P9mhXRvdA5XUpw" aria-label="Mr. Panini YouTubessa"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="3.5" fill="currentColor"/><path d="M10.5 9.3v5.4l4.6-2.7z" fill="#20201f"/></svg></a></div></div><div class="ft-yht"><p class="ft-h">MYYNTIKONTTORI</p><p>Jäspilänkatu 27<br>04250 KERAVA<br>Puh. (09) 7749 5730<br>asiakaspalvelu@panini.fi</p></div><div><a class="btn" href="https://mrpanini.fi/tuotteet/">Tuotteet</a></div><ul class="ft-menu"><li><a href="https://mrpanini.fi/app/uploads/2023/02/tietosuojakaxxytaxxntoxx-fin.pdf">Tietosuojakäytäntö</a></li><li><a href="https://www.oivahymy.fi/yrityshaku?hakusana=mr.%20panini">Oiva-raportti</a></li><li><a href="https://mrpanini.fi/app/uploads/2026/03/qualitysyscert-iso9001-col.png">ISO 9001-sertifikaatti</a></li><li><a href="https://mrpanini.fi/app/uploads/2026/03/foodsafetysyscert-fssc22000-col.png">FSSC22000-sertifikaatti</a></li><li><a href="https://mrpanini.fi/evasteseloste/">Evästeseloste</a></li><li><a href="https://mrpanini.fi/snellman-konsernin-ilmoituskanava/">Snellman-konsernin ilmoituskanava</a></li><li><a href="#">Evästeasetukset</a></li></ul></div></footer></div></body></html>

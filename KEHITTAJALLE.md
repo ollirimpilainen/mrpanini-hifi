@@ -193,3 +193,16 @@ Kaikki päätökset perusteluineen ovat tiedoston `hifi/DESIGN.md` päätösloki
 - 16.12.2026 Heron luvut Poppins 700, ladataan oikeana leikkauksena.
 - 16.12.2026 Uutuusleima on teeman nykyinen `uutuus.png`.
 - 17.12.2026 Hero sovitetaan näkymään, pikalinkit aina näkyvissä.
+
+## Päivitys 21.12.2026: Miskan palaute
+
+- **Etusivun tuoteosio** on nyt heti USP-osion jälkeen. Paninit ja pitat ovat vierekkäin kahdessa kortissa. Kummassakin näkyy yksi iso pakkauskuva kerrallaan, ja kuva vaihtuu itsestään 4 sekunnin välein (häivytys 0,6 s). Kortissa on edistymispalkki ja Pysäytä/Jatka-painike (WCAG 2.2.2). Kun käyttäjä on pyytänyt vähemmän liikettä (`prefers-reduced-motion`), kuva ei vaihdu, ja painike ja palkki piilotetaan. USP-osion alareunan aalto on kerman värinen.
+- **Segmenttisivun vertailutaulukko:** pita sopii turbouuniin.
+- **Materiaalit:** A4/A6 ja A6 ovat nyt A5.
+- **Kombot:** Pita-valinta vaihtaa koko listan, ei vain hintoja: Juoma, Ranskalaiset, Tuunattu pita. Hinnat ovat esimerkkejä, ja Mr. Panini vahvistaa ne.
+- **UKK:** jokaisella segmenttisivulla on yksi segmenttikohtainen kysymys ensimmäisenä. Sisältö tulee Mr. Paninilta (Elina).
+
+## Päivitys 21.12.2026: tuotekaruselli ja segmenttisivut
+
+- Tuotekaruselli: kortit ovat vaakavieritettävä lista (`scroll-snap-type: x mandatory`, jokainen tuote `flex: 0 0 100%`). Kosketus ja ohjauslevy toimivat ilman JS:ää. Pieni JS lisää automaattisen vaihdon 4 s välein, hiiriraahauksen ja nuolinäppäimet sekä nollaa edistymispalkin, kun käyttäjä pyyhkäisee. Pysäytä-painike (checkbox) pysäyttää vaihdon. `prefers-reduced-motion`: ei automaattista vaihtoa. Malli: hifi/tyokalut/hero.py, `TKR_INIT`.
+- Segmenttisivut Kahvilat, Kioskit, Liikunta, Tapahtumat ja Matkailu käyttävät samaa pohjaa kuin Baarit; vain tekstit, heron kuva ja paninin valmistusaika, suositeltu laite, kombot, materiaalikorttien järjestys ja "Ratkaisu myös muille myyntipaikoille" -kortit vaihtuvat. Malli: hifi/seg-*.html.
