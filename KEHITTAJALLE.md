@@ -99,7 +99,7 @@ Järjestys ja taustat. Samanvärisiä osioita ei ole peräkkäin.
 - Alareuna suora, ei aaltoa.
 - Liukuväri vain tekstin takana vasemmassa alakulmassa, kuvan yläosa vapaa. Arvot Pagesin lähteestä (`.ha.kuva::after`). Otsikossa pehmeä tekstivarjo.
 - Pikalinkit: Poppins 600 20 px kerma, keltainen nuoli perässä, ohut kermaviiva yläpuolella.
-- Kuva: flat-lay keltaisella laattapöydällä (Olli 17.12.2026). **Tarvitaan alkuperäinen tiedosto vähintään 2880 px leveänä**, protossa on vain 512 px:n versio.
+- Kuva: flat-lay keltaisella laattapöydällä (Olli 17.12.2026). Alkuperäinen on asiakkaan Drivessa nimellä KMS_1009.jpg (8256 x 5504 px), protossa on 3200 px leveä versio.
 
 **Tuotekortit**
 - Uutuuksissa (Kana-ranch, Pita Kebab, Pita Pulled pork) on **teeman nykyinen leima** `build/images/badges/uutuus.png` (alt "Uusi maku!", luokka `.product-badge`), 80 px leveänä pakkauksen vasemmassa yläkulmassa kuten nykyisessä tuotelistassa. Älä tee uutta leimaa (Olli 16.12.2026).
@@ -174,10 +174,12 @@ Protossa on esimerkkiarvoja, jotta ulkoasua voitiin arvioida. **Mitään näist�
 | Pitan kombohinnat | juoma 9,90-11,50 €, olut 13,90-16,90 €, dippi 8,90-10,50 € (esimerkki) | kysymys 5 |
 | UKK:n vastaukset | vain konseptimaksuun on vastaus | kysymys 13 |
 | Myyntiedustajan titteli, puhelin ja kuva | kuvapaikka | kysymys 10 |
-| Heron kuva | 512 px:n versio | alkuperäinen vähintään 2880 px |
-| Myyntipaikka- ja kombokuvat | tekoälyllä luodut, väliaikaisia | oikeat kuvat (kuvatarvelista Annelle). Kombojen paninikuva on sama kuin Kioskit-kortissa |
+| Heron kuva | valmis, 3200 px | alkuperäinen Drivessa: KMS_1009.jpg |
+| Myyntipaikkakuvat | Drive-kansiosta "Mr. Panini jälleenmyyntisivun kuvat" (Olli 23.12.2026). Tapahtumat vielä tekoälyllä luotu | oma kuva tapahtumasta |
+| Kombokuvat | paninikuva sama kaikissa komboissa | oikeat kuvat |
 | Pitan valokuva kombovalitsimeen | pakkauskuva | kuva |
-| Laite-, materiaali- ja myyntipakettikuvat | harmaat kuvapaikat | kuvat |
+| Materiaali- ja myyntipakettikuvat | samasta Drive-kansiosta (Olli 23.12.2026) | valmis |
+| Laitekuvat ja Baarit-, Kioskit-, Liikunta- ja Tapahtumat-sivujen tarinakuva | harmaat kuvapaikat | kuvat |
 | Referenssitarina | ei sivulla | lisätään myöhemmin, kysymys 14 |
 | Konfiguraattori (Baarit) | ei sivulla | suunnitellaan myöhemmin |
 | Mobiili hi-fi | ei tehty | toteutetaan mobiiliwireframejen mukaan |
