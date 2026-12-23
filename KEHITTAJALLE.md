@@ -173,7 +173,8 @@ Protossa on esimerkkiarvoja, jotta ulkoasua voitiin arvioida. **Mitään näist�
 | Pitan säilyvyys ja mikroaika | 5 vrk, 2 min (esimerkki) | Mr. Panini, kysymykset 1 ja 2 |
 | Pitan kombohinnat | juoma 9,90-11,50 €, olut 13,90-16,90 €, dippi 8,90-10,50 € (esimerkki) | kysymys 5 |
 | UKK:n vastaukset | vain konseptimaksuun on vastaus | kysymys 13 |
-| Myyntiedustajan titteli, puhelin ja kuva | kuvapaikka | kysymys 10 |
+| Myyntiedustajan kuva | mrpanini.fi:n yhteystietosivulta, 150 x 150 px | suurempi alkuperäinen Mr. Paninilta (vähintään 176 x 176 px) |
+| Myyntiedustajan titteli ja puhelin | "Myyntiedustaja", ei puhelinta | kysymys 10 |
 | Heron kuva | valmis, 3200 px | alkuperäinen Drivessa: KMS_1009.jpg |
 | Myyntipaikkakuvat | Drive-kansiosta "Mr. Panini jälleenmyyntisivun kuvat" (Olli 23.12.2026). Tapahtumat vielä tekoälyllä luotu | oma kuva tapahtumasta |
 | Kombokuvat | juoma, olut ja dippi kuvalistan mukaan (Olli 23.12.2026), muut harmaita | puolikas panini ja platter: kuvaus 14.1., jos ei ehditä, kohtia ei julkaista. Kahvi, energiajuoma, ateriat, Jr. Panini, Mr. Panini sellaisenaan ja pitan kombot: ei vielä listalla |
