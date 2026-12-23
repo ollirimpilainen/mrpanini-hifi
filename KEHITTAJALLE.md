@@ -181,7 +181,7 @@ Protossa on esimerkkiarvoja, jotta ulkoasua voitiin arvioida. **Mitään näist�
 | Pitan valokuva kombovalitsimeen | pakkauskuva | kuva |
 | Materiaali- ja myyntipakettikuvat | Drive-kansio ja kuvalista (Olli 23.12.2026) | valmis |
 | Laitekuvat | leipägrilli / parila valmis (466 x 500 px, alkuperäinen puuttuu), muut harmaita | mikro, airfryer ja turbouuni kuvapankista |
-| Tarinakuva segmenttisivuilla | kuvalistan kuva, sama kaikilla sivuilla | valmis, referenssikuvat baareista myöhemmin |
+| Tarinakuva segmenttisivuilla | segmentin oma myyntipaikka, rajaus Drive-kansion kuvasta (Miska 21.12.2026, Olli 23.12.2026) | valmis, paitsi Tapahtumat (väliaikainen tekoälykuva), referenssikuvat myöhemmin |
 | Referenssitarina | ei sivulla | lisätään myöhemmin, kysymys 14 |
 | Konfiguraattori (Baarit) | ei sivulla | suunnitellaan myöhemmin |
 | Mobiili hi-fi | ei tehty | toteutetaan mobiiliwireframejen mukaan |
