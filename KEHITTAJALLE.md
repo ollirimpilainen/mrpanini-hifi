@@ -176,10 +176,11 @@ Protossa on esimerkkiarvoja, jotta ulkoasua voitiin arvioida. **Mitään näist�
 | Myyntiedustajan titteli, puhelin ja kuva | kuvapaikka | kysymys 10 |
 | Heron kuva | valmis, 3200 px | alkuperäinen Drivessa: KMS_1009.jpg |
 | Myyntipaikkakuvat | Drive-kansiosta "Mr. Panini jälleenmyyntisivun kuvat" (Olli 23.12.2026). Tapahtumat vielä tekoälyllä luotu | oma kuva tapahtumasta |
-| Kombokuvat | paninikuva sama kaikissa komboissa | oikeat kuvat |
+| Kombokuvat | olut, kola, kahvi, dippi ja ateria omilla kuvillaan (kuvalista, Olli 23.12.2026) | energiajuoma, pitat, Jr. Panini, Mr. Panini sellaisenaan, puolikas ja platter |
 | Pitan valokuva kombovalitsimeen | pakkauskuva | kuva |
-| Materiaali- ja myyntipakettikuvat | samasta Drive-kansiosta (Olli 23.12.2026) | valmis |
-| Laitekuvat ja Baarit-, Kioskit-, Liikunta- ja Tapahtumat-sivujen tarinakuva | harmaat kuvapaikat | kuvat |
+| Materiaali- ja myyntipakettikuvat | Drive-kansio ja kuvalista (Olli 23.12.2026) | valmis |
+| Laitekuvat | leipägrilli / parila valmis (466 x 500 px, alkuperäinen puuttuu), muut harmaita | mikro, airfryer ja turbouuni kuvapankista |
+| Tarinakuva segmenttisivuilla | Pepperoni-nduja-panini, sama kaikilla sivuilla (kuvalista) | valmis |
 | Referenssitarina | ei sivulla | lisätään myöhemmin, kysymys 14 |
 | Konfiguraattori (Baarit) | ei sivulla | suunnitellaan myöhemmin |
 | Mobiili hi-fi | ei tehty | toteutetaan mobiiliwireframejen mukaan |
